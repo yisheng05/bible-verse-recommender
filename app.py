@@ -10,36 +10,22 @@ st.set_page_config(
 # Custom CSS for a clean, premium look
 st.markdown("""
 <style>
-    .stApp {
-        background-color: #FAFAFA;
-    }
     .stButton>button {
         width: 100%;
         border-radius: 8px;
-        background-color: #2E4053;
-        color: white;
         font-weight: 600;
         transition: all 0.3s ease;
     }
-    .stButton>button:hover {
-        background-color: #1A252F;
-        border-color: #1A252F;
-        color: white;
-    }
     h1, h2, h3 {
-        color: #2E4053;
         font-family: 'Inter', sans-serif;
     }
     .verse-card {
-        background: white;
         padding: 20px;
         border-radius: 12px;
-        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
         margin-bottom: 20px;
         border-left: 4px solid #3498DB;
     }
     .analysis-container {
-        background: #F4F6F6;
         padding: 20px;
         border-radius: 12px;
         margin-bottom: 30px;
@@ -101,7 +87,7 @@ if submitted:
                             <h4>{verse.reference}</h4>
                             <p><strong>NIVUK:</strong> <em>"{verse.text_nivuk}"</em></p>
                             <p><strong>NKJV:</strong> <em>"{verse.text_nkjv}"</em></p>
-                            <p style='color: #5D6D7E; font-size: 0.9em; margin-top: 10px;'><strong>Why this helps:</strong> {verse.explanation}</p>
+                            <p style='font-size: 0.9em; margin-top: 10px;'><strong>Why this helps:</strong> {verse.explanation}</p>
                         </div>
                         """, unsafe_allow_html=True)
                         
